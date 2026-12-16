@@ -1,0 +1,24 @@
+title: "Developer Notes"
+description: "Личный блог разработчика. Практический опыт, программирование и технические решения."
+
+url: "https://vladislavtishkevich.github.io"
+baseurl: ""
+
+lang: ru
+theme: minima
+
+author:
+  name: "Владислав Тишкевич"
+
+header_pages:
+  - articles.md
+  - projects.md
+  - about.md
+
+show_excerpts: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:day/:title/
