@@ -8,7 +8,7 @@ permalink: /articles/
 
 # Все статьи
 
-{% raw %}{% assign posts = site.posts | sort: 'date' | reverse %}{% endraw %}
+{% raw %}{% assign posts = site.posts | sort: 'date' | reverse %}
 
 <div class="category-grid">
 
