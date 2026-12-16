@@ -4,6 +4,8 @@ title: Статьи
 permalink: /articles/
 ---
 
+Здесь собраны мои технические заметки и практические кейсы
+
 # Все статьи
 
 {% raw %}{% assign posts = site.posts | sort: 'date' | reverse %}{% endraw %}
