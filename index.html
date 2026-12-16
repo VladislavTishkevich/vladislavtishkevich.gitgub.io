@@ -1,72 +1,220 @@
+
 ---
 layout: default
 title: Главная
 ---
 
 <section class="hero">
-    <span class="hero-label">DEVELOPER PORTFOLIO</span>
+    <div class="hero-content">
+        <span class="hero-label">
+            <span class="hero-label-dot"></span>
+            DEVELOPER PORTFOLIO
+        </span>
 
-    <h1>Опыт. Код. Решения.</h1>
+        <h1>
+            Разработка.<br>
+            Практика.<br>
+            <span>Результат.</span>
+        </h1>
 
-    <p>
-        Здесь я собираю практический опыт разработки,
-        разбираю технические проблемы и документирую
-        интересные решения.
-    </p>
+        <p>
+            Личные заметки о разработке программного обеспечения.
+            Реальные задачи, технические решения, ошибки и опыт,
+            который стоит сохранить.
+        </p>
 
-    <a href="{{ '/articles/' | relative_url }}" class="hero-button">
-        Читать статьи →
-    </a>
+        <div class="hero-actions">
+            <a href="{{ '/articles/' | relative_url }}" class="hero-button">
+                Читать статьи
+                <span>→</span>
+            </a>
+
+            <a href="{{ '/about/' | relative_url }}" class="hero-link">
+                Обо мне
+            </a>
+        </div>
+
+        <div class="hero-meta">
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>SQL Server</span>
+            <span>PHP</span>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="code-window">
+            <div class="code-window-header">
+                <div class="window-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>developer.js</span>
+            </div>
+
+            <div class="code-window-body">
+                <div><span class="code-muted">01</span> <span class="code-purple">const</span> developer = {</div>
+                <div><span class="code-muted">02</span> &nbsp; experience: <span class="code-green">'practice'</span>,</div>
+                <div><span class="code-muted">03</span> &nbsp; focus: [</div>
+                <div><span class="code-muted">04</span> &nbsp; &nbsp; <span class="code-green">'backend'</span>,</div>
+                <div><span class="code-muted">05</span> &nbsp; &nbsp; <span class="code-green">'frontend'</span>,</div>
+                <div><span class="code-muted">06</span> &nbsp; &nbsp; <span class="code-green">'databases'</span></div>
+                <div><span class="code-muted">07</span> &nbsp; ],</div>
+                <div><span class="code-muted">08</span> &nbsp; learning: <span class="code-blue">true</span></div>
+                <div><span class="code-muted">09</span> };</div>
+                <div class="code-empty"></div>
+                <div><span class="code-muted">10</span> <span class="code-purple">while</span> (developer.learning) {</div>
+                <div><span class="code-muted">11</span> &nbsp; improve();</div>
+                <div><span class="code-muted">12</span> }</div>
+            </div>
+
+            <div class="code-window-footer">
+                <span class="status-dot"></span>
+                Always improving
+                <span class="code-footer-right">UTF-8</span>
+            </div>
+        </div>
+
+        <div class="hero-floating-card">
+            <span class="floating-icon">⌘</span>
+            <div>
+                <strong>Developer Notes</strong>
+                <span>Knowledge base</span>
+            </div>
+        </div>
+    </div>
 </section>
 
-<section class="content-section">
-    <h2>Технические направления</h2>
+<section class="content-section directions-section">
+    <div class="section-heading">
+        <div>
+            <span class="section-label">WHAT I WORK WITH</span>
+            <h2>Технические направления</h2>
+            <p>Инструменты и технологии, с которыми связан мой опыт.</p>
+        </div>
+
+        <span class="section-index">01 / 03</span>
+    </div>
 
     <div class="category-grid">
-        <a href="{{ '/articles/' | relative_url }}" class="category-card">
-            <span>01</span>
+
+        <a href="{{ '/categories/javascript/' | relative_url }}" class="category-card">
+            <div class="category-card-top">
+                <span class="category-icon icon-js">JS</span>
+                <span class="category-number">01</span>
+            </div>
             <h3>JavaScript</h3>
-            <p>Backbone, Marionette, jQuery, RequireJS</p>
+            <p>Backbone, Marionette, jQuery, RequireJS и работа с интерфейсами.</p>
+            <span class="category-arrow">Изучить направление →</span>
         </a>
 
-        <a href="{{ '/articles/' | relative_url }}" class="category-card">
-            <span>02</span>
+        <a href="{{ '/categories/nodejs/' | relative_url }}" class="category-card">
+            <div class="category-card-top">
+                <span class="category-icon icon-node">N</span>
+                <span class="category-number">02</span>
+            </div>
             <h3>Node.js</h3>
-            <p>Socket.IO, Promises, асинхронность</p>
+            <p>Socket.IO, Promises, асинхронность и серверная логика.</p>
+            <span class="category-arrow">Изучить направление →</span>
         </a>
 
-        <a href="{{ '/articles/' | relative_url }}" class="category-card">
-            <span>03</span>
+        <a href="{{ '/categories/sql-server/' | relative_url }}" class="category-card">
+            <div class="category-card-top">
+                <span class="category-icon icon-sql">DB</span>
+                <span class="category-number">03</span>
+            </div>
             <h3>SQL Server</h3>
-            <p>Запросы, индексы, оптимизация</p>
+            <p>SQL-запросы, JOIN, индексы, транзакции и оптимизация.</p>
+            <span class="category-arrow">Изучить направление →</span>
         </a>
 
-        <a href="{{ '/articles/' | relative_url }}" class="category-card">
-            <span>04</span>
+        <a href="{{ '/categories/php/' | relative_url }}" class="category-card">
+            <div class="category-card-top">
+                <span class="category-icon icon-php">PHP</span>
+                <span class="category-number">04</span>
+            </div>
             <h3>PHP</h3>
-            <p>PHP, Laravel, архитектура</p>
+            <p>PHP, Laravel, Composer и организация серверных приложений.</p>
+            <span class="category-arrow">Изучить направление →</span>
         </a>
+
     </div>
 </section>
 
-<section class="content-section">
-    <h2>Последние публикации</h2>
+<section class="content-section publications-section">
+    <div class="section-heading">
+        <div>
+            <span class="section-label">LATEST ARTICLES</span>
+            <h2>Последние публикации</h2>
+            <p>Практические заметки и разборы технических задач.</p>
+        </div>
+
+        <a href="{{ '/articles/' | relative_url }}" class="all-articles-link">
+            Все статьи →
+        </a>
+    </div>
 
     <div class="post-list">
-        {% for post in site.posts limit:6 %}
+        {% assign posts = site.posts | sort: 'date' | reverse %}
+
+        {% for post in posts limit:5 %}
         <article class="post-card">
-            <span class="post-date">
-                {{ post.date | date: "%d.%m.%Y" }}
-            </span>
 
-            <h3>
-                <a href="{{ post.url | relative_url }}">
-                    {{ post.title }}
-                </a>
-            </h3>
+            <div class="post-card-date">
+                <span>{{ post.date | date: "%d" }}</span>
+                <span>{{ post.date | date: "%m.%Y" }}</span>
+            </div>
 
-            <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+            <div class="post-card-content">
+                <div class="post-card-meta">
+                    {% for category in post.categories limit:2 %}
+                    <span class="post-category">{{ category }}</span>
+                    {% endfor %}
+                </div>
+
+                <h3>
+                    <a href="{{ post.url | relative_url }}">
+                        {{ post.title }}
+                    </a>
+                </h3>
+
+                <p>
+                    {{ post.excerpt | strip_html | truncate: 180 }}
+                </p>
+
+                {% if post.tags.size > 0 %}
+                <div class="post-tags">
+                    {% for tag in post.tags limit:4 %}
+                    <span class="post-tag">{{ tag }}</span>
+                    {% endfor %}
+                </div>
+                {% endif %}
+            </div>
+
+            <a href="{{ post.url | relative_url }}" class="post-card-arrow" aria-label="Читать статью">
+                ↗
+            </a>
+
         </article>
+        {% else %}
+        <div class="empty-posts">
+            <span>✦</span>
+            <h3>Публикации скоро появятся</h3>
+            <p>Здесь будут собираться технические заметки и практические кейсы.</p>
+        </div>
         {% endfor %}
     </div>
+</section>
+
+<section class="bottom-banner">
+    <div>
+        <span class="section-label">KEEP EXPLORING</span>
+        <h2>Знания имеют ценность,<br>когда ими делятся.</h2>
+        <p>Изучай, экспериментируй, сохраняй полезное.</p>
+    </div>
+
+    <a href="{{ '/articles/' | relative_url }}" class="banner-button">
+        Перейти к статьям →
+    </a>
 </section>
