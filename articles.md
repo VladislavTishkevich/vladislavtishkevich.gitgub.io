@@ -1,51 +1,41 @@
+
 ---
 layout: page
 title: Статьи
 permalink: /articles/
 ---
 
-# Все статьи
+# Статьи
 
-{% raw %}{% assign categories = site.categories | sort %}
+Здесь собраны мои технические заметки и практические кейсы.
 
-<div class="category-grid">
+## Темы
+
+{% assign categories = site.categories %}
 
 {% for category in categories %}
+{% assign category_name = category[0] %}
+{% assign category_count = category[1].size %}
+{% assign category_slug = category_name | slugify %}
 
-    {% assign category_name = category[0] %}
-    {% assign category_count = category[1].size %}
+### [{{ category_name }}]({{ '/categories/' | append: category_slug | append: '/' | relative_url }})
 
-    <a href="{{ '/categories/' | append: category_name | slugify | append: '/' | relative_url }}"
-       class="category-card">
-
-        <h3>{{ category_name }}</h3>
-
-        <p>{{ category_count }} публикаций</p>
-
-    </a>
+{{ category_count }} публикаций
 
 {% endfor %}
 
-</div>
-
-<hr>
+---
 
 ## Все публикации
 
-{% for post in site.posts %}
+{% assign posts = site.posts | sort: 'date' | reverse %}
 
-<article class="post-card">
+{% for post in posts %}
 
-    <small>{{ post.date | date: "%d.%m.%Y" }}</small>
+**{{ post.date | date: "%d.%m.%Y" }}**
 
-    <h3>
-        <a href="{{ post.url | relative_url }}">
-            {{ post.title }}
-        </a>
-    </h3>
+### [{{ post.title }}]({{ post.url | relative_url }})
 
-    <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+{{ post.excerpt | strip_html | truncate: 180 }}
 
-</article>
-
-{% endfor %}{% endraw %}
+{% endfor %}
