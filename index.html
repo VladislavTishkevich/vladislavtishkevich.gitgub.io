@@ -1,0 +1,72 @@
+---
+layout: default
+title: Главная
+---
+
+<section class="hero">
+    <span class="hero-label">DEVELOPER PORTFOLIO</span>
+
+    <h1>Опыт. Код. Решения.</h1>
+
+    <p>
+        Здесь я собираю практический опыт разработки,
+        разбираю технические проблемы и документирую
+        интересные решения.
+    </p>
+
+    <a href="{{ '/articles/' | relative_url }}" class="hero-button">
+        Читать статьи →
+    </a>
+</section>
+
+<section class="content-section">
+    <h2>Технические направления</h2>
+
+    <div class="category-grid">
+        <a href="{{ '/articles/' | relative_url }}" class="category-card">
+            <span>01</span>
+            <h3>JavaScript</h3>
+            <p>Backbone, Marionette, jQuery, RequireJS</p>
+        </a>
+
+        <a href="{{ '/articles/' | relative_url }}" class="category-card">
+            <span>02</span>
+            <h3>Node.js</h3>
+            <p>Socket.IO, Promises, асинхронность</p>
+        </a>
+
+        <a href="{{ '/articles/' | relative_url }}" class="category-card">
+            <span>03</span>
+            <h3>SQL Server</h3>
+            <p>Запросы, индексы, оптимизация</p>
+        </a>
+
+        <a href="{{ '/articles/' | relative_url }}" class="category-card">
+            <span>04</span>
+            <h3>PHP</h3>
+            <p>PHP, Laravel, архитектура</p>
+        </a>
+    </div>
+</section>
+
+<section class="content-section">
+    <h2>Последние публикации</h2>
+
+    <div class="post-list">
+        {% for post in site.posts limit:6 %}
+        <article class="post-card">
+            <span class="post-date">
+                {{ post.date | date: "%d.%m.%Y" }}
+            </span>
+
+            <h3>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+            </h3>
+
+            <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+        </article>
+        {% endfor %}
+    </div>
+</section>
