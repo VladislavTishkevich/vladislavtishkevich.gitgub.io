@@ -7,8 +7,7 @@ baseurl: ""
 lang: ru
 theme: minima
 
-author:
-  name: "Владислав Тишкевич"
+author: "Владислав Тишкевич"
 
 header_pages:
   - articles.md
