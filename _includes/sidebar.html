@@ -43,8 +43,7 @@
 
     <div class="sidebar-links">
         {% for link in site.sidebar.links %}
-        <a href="{{ link.url | relative_url }}">
-            {{ link.title | escape }}
+        <a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">
             <span>↗</span>
         </a>
         {% endfor %}
