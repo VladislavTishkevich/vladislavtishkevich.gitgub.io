@@ -1,0 +1,168 @@
+
+/* Общая структура */
+
+.site-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 32px;
+  align-items: start;
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+.site-main {
+  min-width: 0;
+}
+
+.site-sidebar {
+  min-width: 0;
+}
+
+.sidebar-inner {
+  position: sticky;
+  top: 24px;
+}
+
+/* Header */
+
+.custom-site-header {
+  background: #269fbd;
+  color: #fff;
+}
+
+.header-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header-logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.header-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar */
+
+.sidebar-section {
+  margin-bottom: 28px;
+}
+
+.sidebar-heading {
+  margin: 0 0 12px;
+  padding-bottom: 9px;
+  border-bottom: 2px solid #ccc;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.sidebar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sidebar-list a {
+  text-decoration: none;
+}
+
+.sidebar-count {
+  color: #888;
+  font-size: 13px;
+}
+
+.sidebar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sidebar-tag {
+  padding: 5px 8px;
+  background: #eee;
+  color: #555;
+  font-size: 13px;
+}
+
+.sidebar-tag sup {
+  margin-left: 3px;
+  color: #888;
+}
+
+/* Footer */
+
+.custom-site-footer {
+  border-top: 1px solid #ddd;
+  background: #f5f5f5;
+}
+
+.footer-inner {
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+.footer-description p {
+  margin: 8px 0;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 16px 0;
+}
+
+.footer-copyright {
+  color: #888;
+  font-size: 13px;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 800px) {
+  .site-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .sidebar-inner {
+    position: static;
+  }
+
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .header-nav {
+    gap: 14px;
+  }
+}
