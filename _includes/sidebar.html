@@ -1,15 +1,39 @@
-<aside class="sidebar-inner">
+<section class="sidebar-section">
+    <h2 class="sidebar-title">Категории</h2>
 
-  {% if site.sidebar.show_categories %}
-    {% include sidebar/categories.html %}
-  {% endif %}
+    {% assign js_posts = site.categories['javascript'] %}
+    <a href="{{ '/categories/javascript/' | relative_url }}" class="sidebar-category-card">
+        <span class="category-icon icon-js">JS</span>
+        <span class="sidebar-category-info">
+            <strong>JavaScript</strong>
+            <small>{{ js_posts.size | default: 0 }} статей</small>
+        </span>
+    </a>
 
-  {% if site.sidebar.show_tags %}
-    {% include sidebar/tags.html %}
-  {% endif %}
+    {% assign node_posts = site.categories['nodejs'] %}
+    <a href="{{ '/categories/nodejs/' | relative_url }}" class="sidebar-category-card">
+        <span class="category-icon icon-node">N</span>
+        <span class="sidebar-category-info">
+            <strong>Node.js</strong>
+            <small>{{ node_posts.size | default: 0 }} статей</small>
+        </span>
+    </a>
 
-  {% if site.sidebar.links.size > 0 %}
-    {% include sidebar/links.html %}
-  {% endif %}
+    {% assign sql_posts = site.categories['sql-server'] %}
+    <a href="{{ '/categories/sql-server/' | relative_url }}" class="sidebar-category-card">
+        <span class="category-icon icon-sql">DB</span>
+        <span class="sidebar-category-info">
+            <strong>SQL Server</strong>
+            <small>{{ sql_posts.size | default: 0 }} статей</small>
+        </span>
+    </a>
 
-</aside>
+    {% assign php_posts = site.categories['php'] %}
+    <a href="{{ '/categories/php/' | relative_url }}" class="sidebar-category-card">
+        <span class="category-icon icon-php">PHP</span>
+        <span class="sidebar-category-info">
+            <strong>PHP</strong>
+            <small>{{ php_posts.size | default: 0 }} статей</small>
+        </span>
+    </a>
+</section>
