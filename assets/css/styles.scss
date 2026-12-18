@@ -3,8 +3,9 @@
 
 @import
   "minima/skins/{{ site.minima.skin | default: 'classic' }}",
-  "minima/initialize",
-  "minima/custom-styles";
+  "minima/initialize";
+
+@import "minima/custom-styles";
 
 // ========================================
 // Общие настройки
