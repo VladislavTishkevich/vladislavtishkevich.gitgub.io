@@ -26,3 +26,24 @@ plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-seo-tag
+
+  sidebar:
+  show_categories: true
+  show_tags: true
+
+  links:
+    - title: "Проекты"
+      url: "/projects/"
+
+    - title: "GitHub"
+      url: "https://github.com/VladislavTishkevich"
+
+footer:
+  text: "Личные заметки о разработке программного обеспечения."
+
+  links:
+    - title: "Обо мне"
+      url: "/about/"
+
+    - title: "RSS"
+      url: "/feed.xml"
