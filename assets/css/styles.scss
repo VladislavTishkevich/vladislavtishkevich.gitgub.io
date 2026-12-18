@@ -658,6 +658,19 @@ body {
     .site-sidebar {
         padding-top: 0;
     }
+    .custom-site-header .header-inner {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .footer-copyright {
+        grid-column: 1;
+    }
 }
 
 // ========================================
