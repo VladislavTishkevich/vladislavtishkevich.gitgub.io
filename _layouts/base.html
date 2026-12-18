@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'ru' }}">
+  {% include head.html %}
+
+  <body>
+    {% include header.html %}
+
+    <div class="site-layout wrapper">
+
+      <main class="site-main" aria-label="Основное содержимое">
+        {{ content }}
+      </main>
+
+      <aside class="site-sidebar" aria-label="Боковая панель">
+        {% include sidebar.html %}
+      </aside>
+
+    </div>
+
+    {% include footer.html %}
+  </body>
+</html>
