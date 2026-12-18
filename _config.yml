@@ -9,12 +9,18 @@ remote_theme: jekyll/minima
 
 author: "Владислав Тишкевич"
 
-header_pages:
-  - articles.md
-  - projects.md
-  - about.md
+minima:
+  skin: classic
 
-show_excerpts: true
+  nav_pages:
+    - articles.md
+    - projects.md
+    - about.md
+
+  show_excerpts: true
+  date_format: "%d.%m.%Y"
+
+permalink: /:year/:month/:day/:title/
 
 plugins:
   - jekyll-remote-theme
