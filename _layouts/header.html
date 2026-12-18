@@ -1,0 +1,21 @@
+<header class="custom-site-header">
+  <div class="header-inner wrapper">
+
+    <a class="header-logo" href="{{ '/' | relative_url }}">
+      {{ site.title | escape }}
+    </a>
+
+    <nav class="header-nav" aria-label="Основная навигация">
+      {% for nav_path in site.minima.nav_pages %}
+        {% assign nav_page = site.pages | where: "path", nav_path | first %}
+
+        {% if nav_page %}
+          <a href="{{ nav_page.url | relative_url }}">
+            {{ nav_page.title | escape }}
+          </a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+
+  </div>
+</header>
