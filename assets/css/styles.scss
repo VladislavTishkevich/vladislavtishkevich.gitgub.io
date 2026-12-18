@@ -649,6 +649,15 @@ body {
     .bottom-banner h2 {
         font-size: 22px;
     }
+
+    .site-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .site-sidebar {
+        padding-top: 0;
+    }
 }
 
 // ========================================
