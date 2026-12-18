@@ -5,7 +5,7 @@ url: "https://vladislavtishkevich.github.io"
 baseurl: ""
 
 lang: ru
-theme: minima
+remote_theme: jekyll/minima
 
 author: "Владислав Тишкевич"
 
@@ -17,6 +17,7 @@ header_pages:
 show_excerpts: true
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
   - jekyll-seo-tag
 
