@@ -1,0 +1,15 @@
+<aside class="sidebar-inner">
+
+  {% if site.sidebar.show_categories %}
+    {% include sidebar/categories.html %}
+  {% endif %}
+
+  {% if site.sidebar.show_tags %}
+    {% include sidebar/tags.html %}
+  {% endif %}
+
+  {% if site.sidebar.links.size > 0 %}
+    {% include sidebar/links.html %}
+  {% endif %}
+
+</aside>
