@@ -24,8 +24,7 @@ title: Главная
 
         <div class="hero-actions">
             <a href="{{ '/articles/' | relative_url }}" class="hero-button">
-                Читать статьи
-                <span>→</span>
+                Читать статьи <span>→</span>
             </a>
 
             <a href="{{ '/about/' | relative_url }}" class="hero-link">
@@ -97,7 +96,6 @@ title: Главная
     </div>
 
     <div class="category-grid">
-
         <a href="{{ '/categories/javascript/' | relative_url }}" class="category-card">
             <div class="category-card-top">
                 <span class="category-icon icon-js">JS</span>
@@ -137,7 +135,6 @@ title: Главная
             <p>PHP, Laravel, Composer и организация серверных приложений.</p>
             <span class="category-arrow">Изучить направление →</span>
         </a>
-
     </div>
 </section>
 
@@ -159,7 +156,6 @@ title: Главная
 
         {% for post in posts limit:5 %}
         <article class="post-card">
-
             <div class="post-card-date">
                 <span>{{ post.date | date: "%d" }}</span>
                 <span>{{ post.date | date: "%m.%Y" }}</span>
@@ -178,9 +174,7 @@ title: Главная
                     </a>
                 </h3>
 
-                <p>
-                    {{ post.excerpt | strip_html | truncate: 180 }}
-                </p>
+                <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
 
                 {% if post.tags.size > 0 %}
                 <div class="post-tags">
@@ -191,10 +185,9 @@ title: Главная
                 {% endif %}
             </div>
 
-            <a href="{{ post.url | relative_url }}" class="post-card-arrow" aria-label="Читать статью">
-                ↗
-            </a>
-
+            <a href="{{ post.url | relative_url }}"
+               class="post-card-arrow"
+               aria-label="Читать статью">↗</a>
         </article>
         {% else %}
         <div class="empty-posts">
