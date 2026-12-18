@@ -27,7 +27,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-  sidebar:
+sidebar:
   show_categories: true
   show_tags: true
 
