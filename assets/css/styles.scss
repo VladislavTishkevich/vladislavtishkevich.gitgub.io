@@ -1,0 +1,651 @@
+---
+---
+
+@import
+  "minima/skins/{{ site.minima.skin | default: 'classic' }}",
+  "minima/initialize";
+
+// ========================================
+// Общие настройки
+// ========================================
+
+.wrapper {
+    max-width: 1180px;
+}
+
+.page-content {
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+body {
+    color: #252b36;
+}
+
+.content-section {
+    margin: 65px 0;
+}
+
+.content-section h2 {
+    margin-bottom: 12px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.content-section p {
+    line-height: 1.7;
+}
+
+// ========================================
+// Hero
+// ========================================
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+
+    padding: 65px 55px;
+    margin: 20px 0 75px;
+
+    border-radius: 18px;
+    background: #192333;
+    color: #fff;
+    overflow: hidden;
+}
+
+.hero-content {
+    min-width: 0;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #85b7ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-label-dot,
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #57d69a;
+}
+
+.hero h1 {
+    margin: 25px 0;
+    color: #fff;
+    font-size: clamp(36px, 5vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    color: #85b7ff;
+}
+
+.hero-content > p {
+    max-width: 560px;
+    color: #c4cfdd;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 28px;
+}
+
+.hero-button,
+.banner-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 22px;
+    border-radius: 7px;
+
+    background: #3978d5;
+    color: #fff !important;
+    font-weight: 600;
+    text-decoration: none !important;
+
+    transition: background .2s, transform .2s;
+}
+
+.hero-button:hover,
+.banner-button:hover {
+    background: #2866c1;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.hero-link {
+    color: #d3deec;
+    text-decoration: none;
+}
+
+.hero-link:hover {
+    color: #fff;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 35px;
+}
+
+.hero-meta span {
+    padding: 6px 10px;
+    border: 1px solid #3a485b;
+    border-radius: 5px;
+    color: #c4cfdd;
+    font-size: 12px;
+}
+
+// ========================================
+// Code window
+// ========================================
+
+.hero-visual {
+    position: relative;
+    min-width: 0;
+    padding-bottom: 35px;
+}
+
+.code-window {
+    overflow: hidden;
+    border: 1px solid #35445a;
+    border-radius: 11px;
+    background: #111a28;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .25);
+}
+
+.code-window-header,
+.code-window-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 17px;
+
+    background: #202c3d;
+    color: #9cacc1;
+    font-size: 12px;
+}
+
+.code-window-header {
+    border-bottom: 1px solid #35445a;
+}
+
+.window-dots {
+    display: flex;
+    gap: 5px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #ef6a65;
+}
+
+.window-dots span:nth-child(2) {
+    background: #e9b64e;
+}
+
+.window-dots span:nth-child(3) {
+    background: #55c98a;
+}
+
+.code-window-body {
+    padding: 20px 17px;
+
+    color: #d7e0ec;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 2;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.code-muted {
+    color: #63748c;
+}
+
+.code-purple {
+    color: #c49aff;
+}
+
+.code-green {
+    color: #91d6a5;
+}
+
+.code-blue {
+    color: #80baff;
+}
+
+.code-empty {
+    height: 12px;
+}
+
+.code-window-footer {
+    border-top: 1px solid #35445a;
+}
+
+.code-footer-right {
+    margin-left: auto;
+}
+
+.hero-floating-card {
+    position: absolute;
+    right: -15px;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 18px;
+    border: 1px solid #e6e9ef;
+    border-radius: 9px;
+
+    background: #fff;
+    color: #252b36;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+}
+
+.floating-icon {
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+
+    background: #edf3fc;
+    color: #3978d5;
+    font-size: 22px;
+}
+
+.hero-floating-card strong,
+.hero-floating-card div > span {
+    display: block;
+}
+
+.hero-floating-card strong {
+    font-size: 13px;
+}
+
+.hero-floating-card div > span {
+    margin-top: 3px;
+    color: #8993a3;
+    font-size: 11px;
+}
+
+// ========================================
+// Заголовки секций
+// ========================================
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 28px;
+}
+
+.section-label {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #3978d5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+.section-index {
+    color: #9aa4b2;
+    font-family: monospace;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.section-heading p {
+    margin-bottom: 0;
+    color: #687386;
+}
+
+// ========================================
+// Карточки направлений
+// ========================================
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    display: block;
+    padding: 25px;
+
+    border: 1px solid #e6e9ef;
+    border-radius: 10px;
+
+    background: #fff;
+    color: #252b36;
+    text-decoration: none !important;
+
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    border-color: #c7d8f1;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .06);
+}
+
+.category-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.category-icon {
+    display: grid;
+    place-items: center;
+
+    min-width: 42px;
+    height: 42px;
+    padding: 0 7px;
+
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.icon-js {
+    background: #fff5cf;
+    color: #987500;
+}
+
+.icon-node {
+    background: #e4f6e8;
+    color: #248b45;
+}
+
+.icon-sql {
+    background: #e8efff;
+    color: #416bc4;
+}
+
+.icon-php {
+    background: #efebff;
+    color: #7058b5;
+}
+
+.category-number {
+    color: #a4adba;
+    font-size: 12px;
+}
+
+.category-card h3 {
+    margin: 19px 0 8px;
+    color: #252b36;
+    font-size: 20px;
+}
+
+.category-card p {
+    margin-bottom: 18px;
+    color: #687386;
+    font-size: 14px;
+}
+
+.category-arrow {
+    color: #3978d5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+// ========================================
+// Публикации
+// ========================================
+
+.all-articles-link {
+    color: #3978d5;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.all-articles-link:hover {
+    text-decoration: underline;
+}
+
+.post-list {
+    border-top: 1px solid #e6e9ef;
+}
+
+.post-card {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr) 35px;
+    align-items: center;
+    gap: 20px;
+
+    padding: 25px 5px;
+    border-bottom: 1px solid #e6e9ef;
+}
+
+.post-card-date {
+    display: flex;
+    flex-direction: column;
+    color: #8993a3;
+    font-size: 12px;
+}
+
+.post-card-date span:first-child {
+    color: #252b36;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.post-card-content {
+    min-width: 0;
+}
+
+.post-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.post-category,
+.post-tag {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: #edf2f8;
+    color: #42658e;
+    font-size: 11px;
+}
+
+.post-card h3 {
+    margin: 9px 0;
+    font-size: 19px;
+}
+
+.post-card h3 a {
+    color: #252b36;
+    text-decoration: none;
+}
+
+.post-card h3 a:hover {
+    color: #3978d5;
+}
+
+.post-card-content > p {
+    margin-bottom: 10px;
+    color: #687386;
+    font-size: 14px;
+}
+
+.post-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.post-card-arrow {
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+    background: #edf3fc;
+    color: #3978d5;
+    text-decoration: none;
+}
+
+.post-card-arrow:hover {
+    background: #3978d5;
+    color: #fff;
+}
+
+.empty-posts {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.empty-posts > span {
+    color: #3978d5;
+    font-size: 28px;
+}
+
+.empty-posts h3 {
+    margin: 12px 0;
+}
+
+.empty-posts p {
+    color: #687386;
+}
+
+// ========================================
+// Нижний баннер
+// ========================================
+
+.bottom-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    padding: 40px;
+    margin: 70px 0 20px;
+
+    border-radius: 12px;
+    background: #edf3fc;
+}
+
+.bottom-banner h2 {
+    margin: 0 0 12px;
+    color: #252b36;
+    font-size: 26px;
+}
+
+.bottom-banner p {
+    margin: 0;
+    color: #687386;
+}
+
+.banner-button {
+    flex-shrink: 0;
+}
+
+// ========================================
+// Адаптивность
+// ========================================
+
+@media (max-width: 850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 45px 30px;
+    }
+
+    .hero-visual {
+        max-width: 550px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .wrapper {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .hero {
+        padding: 35px 22px;
+        margin-top: 10px;
+        border-radius: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-meta {
+        gap: 6px;
+    }
+
+    .hero-floating-card {
+        right: 0;
+    }
+
+    .content-section {
+        margin: 45px 0;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .post-card {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .post-card-arrow {
+        display: none;
+    }
+
+    .bottom-banner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px 22px;
+    }
+
+    .bottom-banner h2 {
+        font-size: 22px;
+    }
+}
