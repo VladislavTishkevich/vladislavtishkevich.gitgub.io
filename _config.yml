@@ -1,3 +1,4 @@
+
 title: "Developer Notes"
 description: "Личный блог разработчика. Практический опыт, программирование и технические решения."
 
@@ -7,16 +8,15 @@ baseurl: ""
 lang: ru
 remote_theme: jekyll/minima
 
-author: "Владислав Тишкевич"
+author:
+  name: "Владислав Тишкевич"
 
 minima:
   skin: classic
-
   nav_pages:
     - articles.md
     - projects.md
     - about.md
-
   show_excerpts: true
   date_format: "%d.%m.%Y"
 
@@ -30,20 +30,16 @@ plugins:
 sidebar:
   show_categories: true
   show_tags: true
-
   links:
     - title: "Проекты"
       url: "/projects/"
-
     - title: "GitHub"
       url: "https://github.com/VladislavTishkevich"
 
 footer:
   text: "Личные заметки о разработке программного обеспечения."
-
   links:
     - title: "Обо мне"
       url: "/about/"
-
     - title: "RSS"
       url: "/feed.xml"
