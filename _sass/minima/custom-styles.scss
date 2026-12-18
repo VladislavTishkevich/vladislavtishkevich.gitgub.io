@@ -175,3 +175,34 @@
     gap: 14px;
   }
 }
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 11px 12px;
+    border: 1px solid #e6e9ef;
+    border-radius: 8px;
+
+    color: #3978d5;
+    background: #fff;
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: background .2s, border-color .2s;
+}
+
+.sidebar-links a:hover {
+    background: #f5f8fc;
+    border-color: #c7d8f1;
+}
+
+.sidebar-links a span {
+    color: #8993a3;
+}
