@@ -1,0 +1,29 @@
+<footer class="custom-site-footer">
+  <div class="footer-inner wrapper">
+
+    <div class="footer-description">
+      <strong>{{ site.title | escape }}</strong>
+
+      {% if site.footer.text %}
+        <p>{{ site.footer.text | escape }}</p>
+      {% else %}
+        <p>{{ site.description | escape }}</p>
+      {% endif %}
+    </div>
+
+    {% if site.footer.links.size > 0 %}
+      <nav class="footer-nav" aria-label="Дополнительная навигация">
+        {% for link in site.footer.links %}
+          <a href="{{ link.url | escape }}">
+            {{ link.title | escape }}
+          </a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+
+    <div class="footer-copyright">
+      © {{ site.time | date: "%Y" }} {{ site.author.name | default: site.title | escape }}
+    </div>
+
+  </div>
+</footer>
