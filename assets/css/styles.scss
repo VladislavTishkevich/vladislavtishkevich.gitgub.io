@@ -650,23 +650,9 @@ body {
     .bottom-banner h2 {
         font-size: 22px;
     }
-
-    .site-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
     
     .site-sidebar {
         padding-top: 0;
-    }
-    .custom-site-header .header-inner {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-    
-    .footer-inner {
-        grid-template-columns: 1fr;
-        gap: 25px;
     }
     
     .footer-copyright {
