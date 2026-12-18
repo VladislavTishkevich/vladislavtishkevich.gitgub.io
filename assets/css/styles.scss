@@ -650,3 +650,86 @@ body {
         font-size: 22px;
     }
 }
+
+// ========================================
+// Основная сетка и sidebar
+// ========================================
+
+.site-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    align-items: start;
+    gap: 30px;
+}
+
+.site-main {
+    min-width: 0;
+}
+
+.site-sidebar {
+    min-width: 0;
+    padding-top: 20px;
+}
+
+.sidebar-section {
+    margin-bottom: 30px;
+}
+
+.sidebar-title {
+    margin: 0 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e6e9ef;
+
+    color: #252b36;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.sidebar-category-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    border: 1px solid #e6e9ef;
+    border-radius: 9px;
+
+    background: #fff;
+    color: #252b36;
+    text-decoration: none !important;
+
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+
+.sidebar-category-card:hover {
+    transform: translateY(-2px);
+    border-color: #c7d8f1;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .05);
+}
+
+.sidebar-category-card .category-icon {
+    flex-shrink: 0;
+    min-width: 36px;
+    width: 36px;
+    height: 36px;
+    font-size: 12px;
+}
+
+.sidebar-category-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 4px;
+}
+
+.sidebar-category-info strong {
+    color: #252b36;
+    font-size: 13px;
+}
+
+.sidebar-category-info small {
+    color: #8993a3;
+    font-size: 11px;
+}
