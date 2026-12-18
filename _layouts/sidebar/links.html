@@ -1,0 +1,15 @@
+{% if site.sidebar.links.size > 0 %}
+<section class="sidebar-section">
+  <h2 class="sidebar-heading">Ссылки</h2>
+
+  <ul class="sidebar-list">
+    {% for link in site.sidebar.links %}
+      <li>
+        <a href="{{ link.url | escape }}">
+          {{ link.title | escape }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
